@@ -1,3 +1,9 @@
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Statsmodels](https://img.shields.io/badge/Statsmodels-4B8BBE?style=for-the-badge&logo=scipy&logoColor=white)
+
 # Retail Sales Forecasting (2019–2021)
 
 An end-to-end time series forecasting project built around `Sales-Export_2019-2020.csv`[span_0](start_span)[span_0](end_span) following a five-day workflow covering data exploration, decomposition, stationarity testing, model comparison, evaluation, and six-month demand forecasting[span_1](start_span)[span_1](end_span).
